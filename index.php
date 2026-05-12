@@ -25,7 +25,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 ?>
 
-<?php require_once "header.php"; ?>
+<?php include "header.php"; ?>
 
 <h2>Bem-vindo ao sistema!</h2>
 
@@ -43,4 +43,4 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 </form>
 
-<?php require_once "footer.php"; ?>
+<?php include "footer.php"; ?>
